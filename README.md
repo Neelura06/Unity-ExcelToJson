@@ -19,7 +19,7 @@ Unity 2022 编辑器插件，将 `.xlsx` Excel 文件一键转换为 JSON 文件
 将 `Editor/`、`Plugins/` 文件夹复制到 Unity 项目的 `Assets/` 目录下。
 
 ### 方式二：下载 UnityPackage
-前往 [Releases](https://github.com/Neelura06/Unity-ExcelToJson/releases) 下载最新的 `.unitypackage` 文件，双击导入。
+前往 [Releases](https://github.com/Neeelura/Unity-ExcelToJson/releases) 下载最新的 `.unitypackage` 文件，双击导入。
 
 ## Excel 格式规范
 
